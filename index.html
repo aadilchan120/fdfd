@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIn Profile Optimizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header>
+        <h1>LinkedIn Profile Optimizer</h1>
+        <p>
+          Paste a LinkedIn profile text export (headline, about, experience, skills) and get
+          actionable recommendations to improve visibility and recruiter appeal.
+        </p>
+      </header>
+
+      <section class="card input-card">
+        <label for="profileInput">LinkedIn profile content</label>
+        <textarea
+          id="profileInput"
+          placeholder="Example:\nHeadline: Product Designer at...\nAbout: ...\nExperience: ...\nSkills: ..."
+        ></textarea>
+
+        <div class="controls">
+          <button id="analyzeBtn">Analyze Profile</button>
+          <button id="sampleBtn" class="secondary">Load Sample</button>
+          <button id="clearBtn" class="secondary">Clear</button>
+        </div>
+      </section>
+
+      <section class="card" id="results" hidden>
+        <h2>Analysis results</h2>
+
+        <div class="score-wrap">
+          <div class="score" id="profileScore">0</div>
+          <div>
+            <p class="score-title">Profile Strength Score</p>
+            <p class="score-sub" id="scoreSummary"></p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article>
+            <h3>Quick wins</h3>
+            <ul id="quickWins"></ul>
+          </article>
+          <article>
+            <h3>Section feedback</h3>
+            <ul id="sectionFeedback"></ul>
+          </article>
+          <article>
+            <h3>Suggested headline</h3>
+            <p id="headlineSuggestion" class="boxed"></p>
+          </article>
+          <article>
+            <h3>Suggested About summary</h3>
+            <p id="aboutSuggestion" class="boxed"></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
